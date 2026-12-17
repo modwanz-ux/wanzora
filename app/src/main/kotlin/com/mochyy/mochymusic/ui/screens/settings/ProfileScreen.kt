@@ -340,7 +340,7 @@ fun ProfileScreen(navController: NavController) {
     }
     val measurer = rememberTextMeasurer()
     val giant = remember {
-        GiantTextState("MOCHY", filledRows = 0..0).apply { color = { lerp(HeaderSurfaceText, StoryTextDark, expand) } }
+        GiantTextState("WANZORA", filledRows = 0..0).apply { color = { lerp(HeaderSurfaceText, StoryTextDark, expand) } }
     }
 
     // whether there's a recap waiting, so the pull hint can say so now and then
@@ -1027,7 +1027,7 @@ fun ProfileScreen(navController: NavController) {
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.ic_mochy_mark),
-                        contentDescription = "Mochy",
+                        contentDescription = "WANZORA",
                         tint = Color.White,
                         modifier = Modifier
                             .size(width = 31.dp, height = 34.dp)

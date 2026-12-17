@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mochy Wiki</title>
-<meta name="description" content="Mochy Music's wiki: how the app works, and how to make modules for it.">
+<meta name="description" content="WANZORA Music's wiki: how the app works, and how to make modules for it.">
 <meta name="theme-color" content="#0e0e0f">
 <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -532,7 +532,7 @@ echo "built build/neon-night.mochyymodule.zip"</code></pre>
   { "key": "style", "label": "Glass", "type": "select", "default": "liquid", "options": [
     { "value": "liquid", "label": "Liquid glass", "glass": { "blur": 7, "uniforms": { "tintAlpha": 0.42 } } },
     { "value": "clear",  "label": "Clear glass",  "glass": { "blur": 2.5, "uniforms": { "tintAlpha": 0.16 } } },
-    { "value": "frost",  "label": "Mochy's frost", "look": { "bottomBar": "FROSTED" } }
+    { "value": "frost",  "label": "WANZORA's frost", "look": { "bottomBar": "FROSTED" } }
   ] },
   { "key": "fringe", "label": "Colour fringe", "type": "toggle", "default": "true",
     "glass": { "uniforms": { "spread": 0.06 } } },
@@ -1642,7 +1642,7 @@ echo "built build/liquid-glass.zip"</code></pre>
   "name": "Liquid Glass",
   "version": "1.0",
   "description": "Turns the nav bar and the mini player into glass that bends what's under it",
-  "author": "Mochy",
+  "author": "WANZORA",
   "icon": "icon.png",
   "banner": "banner.webp",
   "glass": {
@@ -1655,7 +1655,7 @@ echo "built build/liquid-glass.zip"</code></pre>
         "glass": { "blur": 7, "uniforms": { "tintAlpha": 0.42, "bevel": 18, "strength": 14, "saturation": 1.35, "rimAlpha": 0.55 } } },
       { "value": "clear", "label": "Clear glass", "description": "Almost no tint, lovely over bright covers.",
         "glass": { "blur": 2.5, "uniforms": { "tintAlpha": 0.16, "bevel": 22, "strength": 18, "saturation": 1.2, "rimAlpha": 0.7 } } },
-      { "value": "frost", "label": "Mochy's frost", "description": "The usual frosted bars, keeping the rest of this look.",
+      { "value": "frost", "label": "WANZORA's frost", "description": "The usual frosted bars, keeping the rest of this look.",
         "look": { "bottomBar": "FROSTED" } }
     ] },
     { "key": "fringe", "label": "Colour fringe", "type": "toggle", "default": "true",
@@ -2164,7 +2164,7 @@ unzip -l neon-night.mochyymodule.zip</code></pre>
 <tr><td>"The newest release has no module in it"</td><td>the zip's name needs <code>mochyymodule</code> in it and has to end in <code>.zip</code></td></tr>
 <tr><td>"That file isn't a module"</td><td>no <code>manifest.json</code> at the zip's root or one folder in, or it isn't a zip</td></tr>
 <tr><td>"…its .zip doesn't say where from"</td><td>the zip lists <code>search</code>, <code>stream</code>, <code>lyrics</code> or <code>metadata</code> but has no <code>url</code></td></tr>
-<tr><td>"…signed with the same key as your Mochy"</td><td>the zip's code was built with another key, like a debug zip on a release mochy</td></tr>
+<tr><td>"…signed with the same key as your WANZORA"</td><td>the zip's code was built with another key, like a debug zip on a release mochy</td></tr>
 <tr><td>"This module's code didn't start"</td><td>built for another api version, or its module.apk has no entry meta-data. <code>adb logcat -s CodeModules</code> says which</td></tr>
 <tr><td>no update button after a release</td><td>mochy checks each module a few times a day, tap <b>check for updates</b> on its page. the module must have been added from that github project or link (not a file), and the release's zip must say <code>mochyymodule</code></td></tr>
 <tr><td>"Couldn't update …"</td><td>the same reasons as adding it, the message says which. if your new manifest has another <code>id</code>, it's a different module: keep the id</td></tr>
@@ -2333,7 +2333,7 @@ unzip -l neon-night.mochyymodule.zip</code></pre>
     <p>not affiliated by google, apple, or other.</p>
     <span class="footer-year">2026</span>
   </div>
-  <nav class="footer-links" aria-label="Mochy links">
+  <nav class="footer-links" aria-label="WANZORA links">
     <a href="#welcome">Docs</a>
     <a href="https://github.com/realidkroo/Mochy-Music">Github</a>
     <a href="https://discord.gg/NTmqVphbRY">Join discord</a>

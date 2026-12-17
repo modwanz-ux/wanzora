@@ -24,8 +24,8 @@ internal object OfficialApp {
     fun signRequest(context: Context, builder: Request.Builder, method: String, path: String, extra: String = ""): Request? {
         val (time, sig) = sign(context, method, path, extra) ?: return null
         return builder
-            .header("X-Mochy-Time", time)
-            .header("X-Mochy-Sign", sig)
+            .header("X-Wanzora-Time", time)
+            .header("X-Wanzora-Sign", sig)
             .build()
     }
 }

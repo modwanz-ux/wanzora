@@ -231,7 +231,7 @@ class BridgeTest {
         val (module, host) = open(FakeIntegrationModule::class.java.name)
         assertTrue(module.supportsServiceIntegration)
         assertEquals(setOf(ModuleFeature.Integration), module.adds)
-        assertEquals("Mochy", module.profile()?.displayName)
+        assertEquals("Wanzora", module.profile()?.displayName)
         assertEquals("https://open.spotify.com/track/abc", module.shareUrlFor("track", "abc"))
 
         val pls = module.playlists()

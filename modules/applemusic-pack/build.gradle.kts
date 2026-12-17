@@ -80,7 +80,7 @@ dependencies {
 
 fun registerPackTask(variant: String, suffix: String, signedFlag: Boolean) {
     val cap = variant.replaceFirstChar { it.uppercase() }
-    tasks.register<JavaExec>("compileMochyPack$cap") {
+    tasks.register<JavaExec>("compileWanzoraPack$cap") {
         group = "mochy"
         description = "Builds and compiles the standalone Apple Music .mochypck ($variant)"
         dependsOn("assemble$cap", ":modules:pack:jar")

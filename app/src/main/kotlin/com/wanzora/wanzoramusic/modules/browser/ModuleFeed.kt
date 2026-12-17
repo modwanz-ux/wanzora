@@ -246,7 +246,7 @@ class ModuleFeed @Inject constructor(
         val session = _session.value ?: return@withContext FeedResult.SignedOut
         val added = prefs.getStringSet(DirectAddsKey, emptySet()).orEmpty()
         val request = Request.Builder().url("$FeedUrl/modules")
-        if (added.isNotEmpty()) request.header("X-Mochy-Added", added.joinToString(","))
+        if (added.isNotEmpty()) request.header("X-Wanzora-Added", added.joinToString(","))
         val response = try {
             call(request, session) ?: return@withContext FeedResult.Unofficial
         } catch (e: IOException) {
@@ -343,7 +343,7 @@ class ModuleFeed @Inject constructor(
         if (!isAllowed()) return null
         val built = request.header("Authorization", "Bearer $session").build()
         val (time, signature) = StoreSignature.sign(context, built.method, built.url.encodedPath, session) ?: return null
-        val signed = built.newBuilder().header("X-Mochy-Time", time).header("X-Mochy-Sign", signature).build()
+        val signed = built.newBuilder().header("X-Wanzora-Time", time).header("X-Wanzora-Sign", signature).build()
         return client.newCall(signed).execute()
     }
 

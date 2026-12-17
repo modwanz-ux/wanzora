@@ -81,7 +81,7 @@ class SpotifyModuleTest {
         assertTrue(state is AccountState.SignedIn)
         val profile = module.profile()
         assertNotNull(profile)
-        assertEquals("Mochy Listener", profile!!.displayName)
+        assertEquals("Wanzora Listener", profile!!.displayName)
         assertEquals("user123", profile.handle)
         assertEquals("ID", profile.region)
         assertEquals("Premium", profile.planLabel)

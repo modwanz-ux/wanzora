@@ -117,7 +117,7 @@ class AppleMusicModule : SourceModule, ServiceIntegrationModule, ModuleIdentity 
         sessionOrigins = setOf("https://music.apple.com"),
         desktopSite = false,
         title = "Sign in to Apple Music",
-        subtitle = "Streams in Mochy and syncs your library",
+        subtitle = "Streams in Wanzora and syncs your library",
     )
 
     override val choices = listOf(

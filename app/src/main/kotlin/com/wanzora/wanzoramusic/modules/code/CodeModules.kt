@@ -93,7 +93,7 @@ internal object CodeModules {
         val info = context.packageManager.getPackageArchiveInfo(apk.path, SignatureFlags or PackageManager.GET_META_DATA)
         val verified = signedLikeMochy(context, info)
         if (!verified && !allowUnverified) {
-            Timber.tag(Tag).w("Skipping the module in $folder: not signed like Mochy")
+            Timber.tag(Tag).w("Skipping the module in $folder: not signed like Wanzora")
             return null
         }
         val entry = info?.applicationInfo?.metaData?.getString(ModuleRegistry.EntryMetaKey) ?: return null

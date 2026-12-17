@@ -93,7 +93,7 @@ class LoadedPackProvider(
 
 internal object MochyPackManager {
 
-    private const val Tag = "MochyPackManager"
+    private const val Tag = "WanzoraPackManager"
     private const val PacksKey = "installed_mochy_packs"
     private const val PackFileName = "pack.mochypck"
     private const val MaxPackBytes = MochyPackConstants.MAX_PAYLOAD_BYTES + MochyPackConstants.MAX_INDEX_BYTES
@@ -191,7 +191,7 @@ internal object MochyPackManager {
         if (!official) {
             val reason = when {
                 !PackSandbox.isSupported -> "Community packs need Android 8 or newer"
-                verified.index.nativeAbis.isNotEmpty() -> "Community packs can't bring native libraries, only packs signed by Mochy can"
+                verified.index.nativeAbis.isNotEmpty() -> "Community packs can't bring native libraries, only packs signed by Wanzora can"
                 dexCount == 0 -> "Pack has no code in it"
                 dexCount > 1 && Build.VERSION.SDK_INT < 27 -> "This pack needs Android 8.1 or newer"
                 else -> null
@@ -346,7 +346,7 @@ internal object MochyPackManager {
         val inspected = MochyPackReader.inspect(packFile) as? PackInspectResult.Valid ?: return null
         val index = inspected.index
         if (inspected.header.moduleApiVersion != MODULE_API_VERSION) {
-            Timber.tag(Tag).w("Skipping pack %s: built for API %d, Mochy expects %d", info.packId, inspected.header.moduleApiVersion, MODULE_API_VERSION)
+            Timber.tag(Tag).w("Skipping pack %s: built for API %d, Wanzora expects %d", info.packId, inspected.header.moduleApiVersion, MODULE_API_VERSION)
             return null
         }
 

@@ -171,8 +171,8 @@ class FakeIntegrationModule : ServiceIntegrationModule {
 
     private lateinit var host: ModuleHost
     override fun attach(host: ModuleHost) { this.host = host }
-    override fun accountState(): AccountState = AccountState.SignedIn("Mochy")
-    override fun profile() = IntegrationProfile(displayName = "Mochy", handle = "mochy", region = "US", planLabel = "Premium")
+    override fun accountState(): AccountState = AccountState.SignedIn("Wanzora")
+    override fun profile() = IntegrationProfile(displayName = "Wanzora", handle = "mochy", region = "US", planLabel = "Premium")
 
     override suspend fun playlists(limit: Int) = listOf(
         IntegrationPlaylist(id = "pl1", name = "Chill", trackCount = 10, shareUrl = "https://open.spotify.com/playlist/pl1"),

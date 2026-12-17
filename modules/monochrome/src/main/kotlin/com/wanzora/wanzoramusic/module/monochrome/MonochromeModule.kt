@@ -471,7 +471,7 @@ class MonochromeModule : SourceModule, ServerListModule {
         // the check gets what's left of mochy's wait for the song once the search and the stream's first bytes have had theirs
         val wait = if (testing) TestCheckWaitMs else (host.waitMs - CheckMarginMs).coerceAtLeast(CheckWaitMs)
         val fresh = runCatching { running.get(wait, TimeUnit.MILLISECONDS) }.getOrNull()
-        report(DiagnosticStep("Quick check", fresh != null, if (fresh != null) "Passed" else "Not passed yet, Mochy shows it at the top when it needs a tap"))
+        report(DiagnosticStep("Quick check", fresh != null, if (fresh != null) "Passed" else "Not passed yet, Wanzora shows it at the top when it needs a tap"))
         return fresh?.value
     }
 

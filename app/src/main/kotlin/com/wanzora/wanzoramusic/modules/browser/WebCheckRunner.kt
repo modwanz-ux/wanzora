@@ -83,7 +83,7 @@ object WebCheckRunner {
         view.settings.javaScriptEnabled = true
         view.settings.domStorageEnabled = true
         // the webview's own name, with mochy's added so the site can tell who's asking
-        view.settings.userAgentString = "${view.settings.userAgentString} ${com.wanzora.wanzoramusic.modules.MochyUserAgent.token}"
+        view.settings.userAgentString = "${view.settings.userAgentString} ${com.wanzora.wanzoramusic.modules.WanzoraUserAgent.token}"
         view.setBackgroundColor(Color.TRANSPARENT)
         // cloudflare's box is a frame from its own site, which keeps its cookie like it would in a browser
         CookieManager.getInstance().setAcceptThirdPartyCookies(view, true)

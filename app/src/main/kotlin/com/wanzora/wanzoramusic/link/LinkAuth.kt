@@ -36,12 +36,12 @@ class LinkVerdict(val id: String?, val reason: String?)
 
 // how paired devices prove a call is theirs: an hmac over the call with the time and a nonce, so a copied call is no good to anyone listening on the wi-fi
 object LinkAuth {
-    const val Header = "X-Mochy-Auth"
+    const val Header = "X-Wanzora-Auth"
 
     // a turned away call says who turned it away, why, and the time there, so the caller only unpairs when its own partner says it doesn't know it
-    const val RefusedBy = "X-Mochy-Id"
-    const val RefusedFor = "X-Mochy-Reason"
-    const val RefusedAt = "X-Mochy-Time"
+    const val RefusedBy = "X-Wanzora-Id"
+    const val RefusedFor = "X-Wanzora-Reason"
+    const val RefusedAt = "X-Wanzora-Time"
     private const val Scheme = "v2"
     private const val MacName = "HmacSHA256"
 

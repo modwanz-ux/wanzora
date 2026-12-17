@@ -977,8 +977,8 @@ class NavidromeModule : SourceModule, ServiceIntegrationModule, ModuleFields {
         const val OptionMp3_192 = "mp3_192"
 
         private const val SubsonicApiVersion = "1.16.1"
-        private const val ClientName = "Mochy"
-        private const val ClientUserAgent = "Mochy/10.0 (OpenSubsonic)"
+        private const val ClientName = "Wanzora"
+        private const val ClientUserAgent = "Wanzora/10.0 (OpenSubsonic)"
         private const val MissTtlMs = 15L * 60 * 1000
 
         private const val KeyServerUrl = "server_url"

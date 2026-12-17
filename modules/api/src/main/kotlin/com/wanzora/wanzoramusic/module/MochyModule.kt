@@ -86,8 +86,8 @@ interface ModuleHost {
     /** runs a site's own bot check in mochy's browser, out of sight unless it wants a tap, blocking; its token, or null when it failed, nobody passed it or the module isn't mochy's own (a default, so modules built for this version before it still load) */
     fun webCheck(check: WebCheck): String? = null
 
-    /** what mochy calls itself on the web ("Mochy/10.3.0 (Android 13)"), so a module says who's asking instead of passing for a browser; a default, so hosts built before it still work */
-    val userAgent: String get() = "Mochy"
+    /** what mochy calls itself on the web ("Wanzora/10.3.0 (Android 13)"), so a module says who's asking instead of passing for a browser; a default, so hosts built before it still work */
+    val userAgent: String get() = "Wanzora"
 
     /** how long mochy waits for this module's answer to a song before moving on, set in Audio Quality; a module that waits on something slow itself keeps inside it */
     val waitMs: Long get() = 12_000L

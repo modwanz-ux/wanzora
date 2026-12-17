@@ -23,7 +23,7 @@ class CrashHandler private constructor(
             val crashLog = sanitizeCrashLog(buildCrashLog(throwable))
             Timber.e("App crashed:\n%s", crashLog)
             // timber isn't planted in release builds and the process is killed right after, so without this a release crash left nothing behind at all, log e is kept by r8
-            android.util.Log.e("MochyCrash", crashLog)
+            android.util.Log.e("WanzoraCrash", crashLog)
             // and on the phone since logcat has long moved on by the time a crash gets looked at, read it back with adb shell run as the package cat files last crash txt
             runCatching { java.io.File(applicationContext.filesDir, LAST_CRASH_FILE).writeText(crashLog) }
 
@@ -63,7 +63,7 @@ class CrashHandler private constructor(
         const val LAST_CRASH_FILE = "last_crash.txt"
 
         private val AuthHeaderPattern = Regex(
-            """(?i)(Authorization|Proxy-Authorization|X-Mochy-Auth|X-Mochy-Key)\s*[:=]\s*([^\r\n,]+)""",
+            """(?i)(Authorization|Proxy-Authorization|X-Wanzora-Auth|X-Wanzora-Key)\s*[:=]\s*([^\r\n,]+)""",
         )
         private val BearerOrBasicPattern = Regex(
             """(?i)\b(Bearer|Basic|Token|SAPISIDHASH|DeepL-Auth-Key)\s+[A-Za-z0-9._~+/=-]{6,}""",

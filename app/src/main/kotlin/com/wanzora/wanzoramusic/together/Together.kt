@@ -380,8 +380,8 @@ class Together @Inject constructor(
             }
             buildMap {
                 if (session.isNotEmpty()) put("Authorization", "Bearer $session")
-                put("X-Mochy-Time", time)
-                put("X-Mochy-Sign", sig)
+                put("X-Wanzora-Time", time)
+                put("X-Wanzora-Sign", sig)
             }
         } else {
             emptyMap()

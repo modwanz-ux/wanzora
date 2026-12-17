@@ -19,7 +19,7 @@ class MochyPackFormatTest {
 
         val draft = MochyPackIndex(
             packId = "mochy.essentials",
-            name = "Mochy Essentials",
+            name = "Wanzora Essentials",
             version = "1.0.0",
             versionCode = 1,
             description = "All online sources, lyrics, covers and canvas",

@@ -146,7 +146,7 @@
     <string name="modules_file_not_signed">Ce module exécute son propre code ; il doit donc être signé avec la même clé que votre version de Wanzora, ce qui n\'est pas le cas de cette copie. Procurez-vous celle prévue pour votre version de Wanzora.</string>
     <string name="modules_code_broken">Le code de ce module n\'a pas pu démarrer. Il a peut-être été conçu pour une autre version de Wanzora.</string>
     <string name="modules_github_no_release">Ce projet GitHub n\'a pas encore publié de version. Demandez à son auteur d\'en publier une avec le fichier .zip du module en pièce jointe.</string>
-    <string name="modules_github_no_module">La dernière version publiée ne contient aucun module. Wanzora recherche un fichier .zip contenant \"mochyymodule\" dans son nom, comme glass.mochyymodule.zip.</string>
+    <string name="modules_github_no_module">La dernière version publiée ne contient aucun module. Wanzora recherche un fichier .zip contenant \"wanzoramodule\" dans son nom, comme glass.wanzoramodule.zip.</string>
     <string name="skin_customise_row">Personnaliser %1$s</string>
     <string name="skin_customise_title">Personnaliser</string>
     <string name="skin_audio_lossy">Avec perte</string>

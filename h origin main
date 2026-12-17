@@ -1,7 +1,7 @@
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/component/GlFallbackEngine.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/component/GlFallbackEngine.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/component/GlFallbackEngine.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/component/GlFallbackEngine.kt[m
 [1mindex d9bf79e..4b6669c 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/component/GlFallbackEngine.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/component/GlFallbackEngine.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/component/GlFallbackEngine.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/component/GlFallbackEngine.kt[m
 [36m@@ -171,7 +171,7 @@[m [minternal object GlFallbackEngine {[m
      @Synchronized[m
      private fun ensureHandler(): Handler {[m
@@ -11,10 +11,10 @@
          thread = t[m
          return Handler(t.looper).also { handler = it }[m
      }[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/launch/AnimationPreload.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/launch/AnimationPreload.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/launch/AnimationPreload.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/launch/AnimationPreload.kt[m
 [1mindex 179ccdf..83ff6fb 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/launch/AnimationPreload.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/launch/AnimationPreload.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/launch/AnimationPreload.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/launch/AnimationPreload.kt[m
 [36m@@ -46,7 +46,7 @@[m [minternal suspend fun preloadAnimations(context: Context) = withContext(Dispatche[m
          val prefs = context.dataStore.data.first()[m
          if (prefs[PreloadAnimationsKey] == false || prefs[EnableElementBlurAnimatorKey] == false) return@withContext[m
@@ -24,14 +24,14 @@
          try {[m
              prepareCardMotion()[m
              val glass = prefs[DisableBlurKey] != true[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/LyricsSourceFooter.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/LyricsSourceFooter.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/LyricsSourceFooter.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/LyricsSourceFooter.kt[m
 [1mindex e0c7d25..1dbdb20 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/LyricsSourceFooter.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/LyricsSourceFooter.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/LyricsSourceFooter.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/LyricsSourceFooter.kt[m
 [36m@@ -132,10 +132,10 @@[m [mprivate fun ReadingCredit(rawLyrics: String?) {[m
      val library = when (switch) {[m
-         com.mochyy.mochymusic.constants.LyricsRomanizeJapaneseKey -> "Kuromoji"[m
-         com.mochyy.mochymusic.constants.LyricsRomanizeChineseKey -> "TinyPinyin"[m
+         com.wanzora.wanzoramusic.constants.LyricsRomanizeJapaneseKey -> "Kuromoji"[m
+         com.wanzora.wanzoramusic.constants.LyricsRomanizeChineseKey -> "TinyPinyin"[m
 [31m-        else -> "Mochy"[m
 [32m+[m[32m        else -> "WANZORA"[m
      }[m
@@ -41,10 +41,10 @@
      Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {[m
          LabeledText([m
              label = stringResource(R.string.pc_lyrics_reading_source),[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/PlayerHandle.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/PlayerHandle.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/PlayerHandle.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/PlayerHandle.kt[m
 [1mindex 981329d..81611c5 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/PlayerHandle.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/PlayerHandle.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/PlayerHandle.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/PlayerHandle.kt[m
 [36m@@ -219,7 +219,7 @@[m [mfun PlayerHandle([m
  [m
  // shared background handler thread for pixelcopy callbacks so luminance probes stay off the main looper[m
@@ -54,10 +54,10 @@
          isDaemon = true[m
          start()[m
      }[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/ipod/IpodMenu.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/ipod/IpodMenu.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/ipod/IpodMenu.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/ipod/IpodMenu.kt[m
 [1mindex 18145ad..96dde5d 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/ipod/IpodMenu.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/ipod/IpodMenu.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/ipod/IpodMenu.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/ipod/IpodMenu.kt[m
 [36m@@ -23,7 +23,7 @@[m [mimport kotlinx.coroutines.launch[m
  // one screen of the ipod's menu tree, named the way its header shows it[m
  @Immutable[m
@@ -67,10 +67,10 @@
      data object Music : IpodPage("", R.string.ps_ipod_music)[m
      data object NowPlaying : IpodPage("", R.string.ps_ipod_now_playing)[m
      data object CoverFlow : IpodPage("", R.string.ps_ipod_cover_flow)[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/lockscreen/LockScreenClock.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/lockscreen/LockScreenClock.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/lockscreen/LockScreenClock.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/lockscreen/LockScreenClock.kt[m
 [1mindex d0d3258..5fbb430 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/lockscreen/LockScreenClock.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/lockscreen/LockScreenClock.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/lockscreen/LockScreenClock.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/lockscreen/LockScreenClock.kt[m
 [36m@@ -168,7 +168,7 @@[m [minternal fun LockScreenTitleInline([m
          modifier = modifier,[m
      ) {[m
@@ -80,10 +80,10 @@
              maxLines = 1,[m
              overflow = TextOverflow.Ellipsis,[m
              style = TextStyle([m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/ShareCanvas.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/ShareCanvas.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/ShareCanvas.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/ShareCanvas.kt[m
 [1mindex bfdd779..1c2ebb6 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/ShareCanvas.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/ShareCanvas.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/ShareCanvas.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/ShareCanvas.kt[m
 [36m@@ -95,7 +95,7 @@[m [minternal fun MochyMark(color: Color, size: Float = 14f) {[m
              modifier = Modifier.size((size + 2f).dp),[m
          )[m
@@ -93,10 +93,10 @@
      }[m
  }[m
  [m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/song/export/ShareTargets.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/song/export/ShareTargets.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/song/export/ShareTargets.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/song/export/ShareTargets.kt[m
 [1mindex ae3a057..6b0d556 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/song/export/ShareTargets.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/share/song/export/ShareTargets.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/song/export/ShareTargets.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/share/song/export/ShareTargets.kt[m
 [36m@@ -142,7 +142,7 @@[m [mprivate suspend fun saveToGallery(context: Context, file: ShareFile): Boolean =[m
          val values = ContentValues().apply {[m
              put(MediaStore.MediaColumns.DISPLAY_NAME, file.file.name)[m
@@ -106,10 +106,10 @@
          }[m
          val collection = if (video) MediaStore.Video.Media.EXTERNAL_CONTENT_URI else MediaStore.Images.Media.EXTERNAL_CONTENT_URI[m
          val uri = context.contentResolver.insert(collection, values) ?: return@runCatching false[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SkinQueue.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SkinQueue.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SkinQueue.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SkinQueue.kt[m
 [1mindex 6acd886..2f9fb9f 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SkinQueue.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SkinQueue.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SkinQueue.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SkinQueue.kt[m
 [36m@@ -589,7 +589,7 @@[m [mprivate fun SkinTreeChip([m
  // a small made-up queue for the style picker's still preview, so up-next cards aren't blank there[m
  private val PreviewQueue = QueueState([m
@@ -119,10 +119,10 @@
          QueueItemData(uid = 1, mediaId = "preview-1", title = "Midnight Walk", artist = "Luna Tape", artworkUri = null, duration = 198_000L),[m
          QueueItemData(uid = 2, mediaId = "preview-2", title = "Rain on Glass", artist = "Soft Static", artworkUri = null, duration = 242_000L),[m
          QueueItemData(uid = 3, mediaId = "preview-3", title = "Late Train", artist = "Koto", artworkUri = null, duration = 185_000L),[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SurfaceSession.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SurfaceSession.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SurfaceSession.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SurfaceSession.kt[m
 [1mindex 6b2da51..b5fb4cc 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SurfaceSession.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/player/styles/SurfaceSession.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SurfaceSession.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/player/styles/SurfaceSession.kt[m
 [36m@@ -103,7 +103,7 @@[m [minternal object SurfaceSession {[m
              requestedExtras = extras.map { it.absolutePath }[m
              stopped = false[m
@@ -132,10 +132,10 @@
                  isDaemon = true[m
                  start()[m
              }[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/HomeScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/HomeScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/HomeScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/HomeScreen.kt[m
 [1mindex f938a24..236d30e 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/HomeScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/HomeScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/HomeScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/HomeScreen.kt[m
 [36m@@ -559,7 +559,7 @@[m [mprivate fun HomeShell() {[m
          ) {[m
              Icon([m
@@ -151,13 +151,13 @@
                              painter = painterResource(R.drawable.ic_mochy_mark),[m
 [31m-                            contentDescription = "Mochy",[m
 [32m+[m[32m                            contentDescription = "WANZORA",[m
-                             tint = com.mochyy.mochymusic.ui.theme.LookTheme.ink ?: Color.White,[m
+                             tint = com.wanzora.wanzoramusic.ui.theme.LookTheme.ink ?: Color.White,[m
                              modifier = Modifier[m
                                  .launchMarkTarget()[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/DonateSheet.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/DonateSheet.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/DonateSheet.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/DonateSheet.kt[m
 [1mindex a7d95d2..80f1f8d 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/DonateSheet.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/DonateSheet.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/DonateSheet.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/DonateSheet.kt[m
 [36m@@ -76,7 +76,7 @@[m [mprivate fun DonateSheetContent() {[m
          val room = sheetHandleRoom()[m
  [m
@@ -167,10 +167,10 @@
              modifier =[m
                  Modifier[m
                      .align(Alignment.TopEnd)[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/NameMarquee.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/NameMarquee.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/NameMarquee.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/NameMarquee.kt[m
 [1mindex 4e5b8d2..22e4cc8 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/NameMarquee.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/donate/NameMarquee.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/NameMarquee.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/donate/NameMarquee.kt[m
 [36m@@ -38,7 +38,7 @@[m [mimport kotlinx.coroutines.Dispatchers[m
  import kotlinx.coroutines.withContext[m
  import kotlin.math.ceil[m
@@ -180,10 +180,10 @@
  [m
  // the band is this many capital-heights tall: two rows, the gap between them, a sliver under the bottom one, the top one tucked a bit past the edge[m
  private const val BandInCaps = 2.13f[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/playlist/AutoPlaylistScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/playlist/AutoPlaylistScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/playlist/AutoPlaylistScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/playlist/AutoPlaylistScreen.kt[m
 [1mindex 132674a..a16a9e3 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/playlist/AutoPlaylistScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/playlist/AutoPlaylistScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/playlist/AutoPlaylistScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/playlist/AutoPlaylistScreen.kt[m
 [36m@@ -683,7 +683,7 @@[m [mprivate fun LikedSourceSeparator(source: ImportSource?, modifier: Modifier = Mod[m
          }[m
          Spacer(Modifier.width(6.dp))[m
@@ -193,10 +193,10 @@
              style = PlaylistStatsStyle,[m
              color = Color.White.copy(alpha = 0.62f),[m
              maxLines = 1,[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/profiles/ProfileSheetHost.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/profiles/ProfileSheetHost.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/profiles/ProfileSheetHost.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/profiles/ProfileSheetHost.kt[m
 [1mindex 030edaf..493b0cb 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/profiles/ProfileSheetHost.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/profiles/ProfileSheetHost.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/profiles/ProfileSheetHost.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/profiles/ProfileSheetHost.kt[m
 [36m@@ -308,7 +308,7 @@[m [mprivate fun FlyingCard(controller: ProfileSheetController, origin: OriginHolder)[m
                      .graphicsLayer { alpha = (1f - progress() * 2.3f).coerceIn(0f, 1f) },[m
              ) {[m
@@ -206,10 +206,10 @@
                      color = Color(0xFFDCDCDC),[m
                      background = Color.Transparent,[m
                      fontSizeSp = unitDp.value * 16.5f,[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/IdCardBack.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/IdCardBack.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/IdCardBack.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/IdCardBack.kt[m
 [1mindex f7f8b85..0b05dae 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/IdCardBack.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/IdCardBack.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/IdCardBack.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/IdCardBack.kt[m
 [36m@@ -238,7 +238,7 @@[m [minternal fun IdCardBack([m
                  }[m
              }[m
@@ -228,10 +228,10 @@
      }[m
      Box([m
          modifier = Modifier[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapGreyScenes.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapGreyScenes.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapGreyScenes.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapGreyScenes.kt[m
 [1mindex c4d5700..0cd8b8a 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapGreyScenes.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapGreyScenes.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapGreyScenes.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapGreyScenes.kt[m
 [36m@@ -94,7 +94,7 @@[m [mprivate fun slot(left: Float, top: Float, d: Float, into: FloatArray) {[m
      into[2] = d[m
  }[m
@@ -241,10 +241,10 @@
  [m
  // the order the outer rows slide in as the columns turn into rows[m
  private val HelloRows = intArrayOf(-2, 2, -3, 3, -4, 4)[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapReceipt.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapReceipt.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapReceipt.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapReceipt.kt[m
 [1mindex 64e458f..fb21456 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapReceipt.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapReceipt.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapReceipt.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapReceipt.kt[m
 [36m@@ -231,7 +231,7 @@[m [minternal fun RecapReceiptPaper([m
      ) {[m
          ReceiptCenterLine(dashes)[m
@@ -254,10 +254,10 @@
              style = editorialText(20f, FontWeight.ExtraBold, ReceiptInk, trackingEm = 0.12f),[m
              textAlign = TextAlign.Center,[m
              modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapShare.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapShare.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapShare.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapShare.kt[m
 [1mindex 178324b..51f256f 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapShare.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/RecapShare.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapShare.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/RecapShare.kt[m
 [36m@@ -818,7 +818,7 @@[m [mprivate suspend fun saveToGallery(context: Context, file: File, mimeType: String[m
          val values = ContentValues().apply {[m
              put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)[m
@@ -267,10 +267,10 @@
          }[m
          val collection = if (isVideo) MediaStore.Video.Media.EXTERNAL_CONTENT_URI else MediaStore.Images.Media.EXTERNAL_CONTENT_URI[m
          val uri = context.contentResolver.insert(collection, values) ?: return@runCatching false[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/StatsScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/StatsScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/StatsScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/StatsScreen.kt[m
 [1mindex c44986b..7013e0b 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/StatsScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/recap/StatsScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/StatsScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/recap/StatsScreen.kt[m
 [36m@@ -367,7 +367,7 @@[m [mfun StatsScreen(navController: NavController) {[m
              Box(contentAlignment = Alignment.CenterStart) {[m
                  Icon([m
@@ -280,10 +280,10 @@
                      tint = Color.White,[m
                      modifier =[m
                          Modifier[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/MochySettingsScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/MochySettingsScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/MochySettingsScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/MochySettingsScreen.kt[m
 [1mindex 36bda8c..9da20d5 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/MochySettingsScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/MochySettingsScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/MochySettingsScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/MochySettingsScreen.kt[m
 [36m@@ -507,7 +507,7 @@[m [mfun MochySettingsScreen(navController: NavController, pane: SettingsPane? = null[m
                  Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {[m
                      Icon([m
@@ -293,10 +293,10 @@
                          tint = Color.White,[m
                          modifier = Modifier.size(SettingsMarkSize),[m
                      )[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/PlaybackSettingsScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/PlaybackSettingsScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/PlaybackSettingsScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/PlaybackSettingsScreen.kt[m
 [1mindex d4e83e3..86d55bf 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/PlaybackSettingsScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/PlaybackSettingsScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/PlaybackSettingsScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/PlaybackSettingsScreen.kt[m
 [36m@@ -147,7 +147,7 @@[m [mprivate fun listeningItems(): List<SettingsItem> {[m
          ),[m
          // realme, oppo and xiaomi close a swiped away app even mid song unless it's let off battery optimisation[m
@@ -306,10 +306,10 @@
              title = stringResource(R.string.playback_run_in_background),[m
              value = stringResource(R.string.playback_run_in_background_desc),[m
              icon = rememberVectorPainter(Icons.Rounded.BatteryChargingFull),[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/ProfileScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/ProfileScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/ProfileScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/ProfileScreen.kt[m
 [1mindex 6acf29b..f0ffcb8 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/ProfileScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/ProfileScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/ProfileScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/ProfileScreen.kt[m
 [36m@@ -340,7 +340,7 @@[m [mfun ProfileScreen(navController: NavController) {[m
      }[m
      val measurer = rememberTextMeasurer()[m
@@ -328,10 +328,10 @@
                          tint = Color.White,[m
                          modifier = Modifier[m
                              .size(width = 31.dp, height = 34.dp)[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/devspace/DevSpaceData.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/devspace/DevSpaceData.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/devspace/DevSpaceData.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/devspace/DevSpaceData.kt[m
 [1mindex 73a5121..bd5c045 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/devspace/DevSpaceData.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/devspace/DevSpaceData.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/devspace/DevSpaceData.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/devspace/DevSpaceData.kt[m
 [36m@@ -120,7 +120,7 @@[m [mobject DevSpaceRepository {[m
          c.connectTimeout = 8000[m
          c.readTimeout = 10000[m
@@ -341,10 +341,10 @@
          try {[m
              val code = c.responseCode[m
              if (code == 403 || code == 429) throw RateLimited()[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/CaptureWebView.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/CaptureWebView.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/CaptureWebView.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/CaptureWebView.kt[m
 [1mindex e51a69f..63a67f9 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/CaptureWebView.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/CaptureWebView.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/CaptureWebView.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/CaptureWebView.kt[m
 [36m@@ -49,7 +49,7 @@[m [mimport timber.log.Timber[m
  import java.util.concurrent.atomic.AtomicReference[m
  [m
@@ -354,10 +354,10 @@
  [m
  // headers the web players send with their session: the token itself and spotify's client details[m
  private val SESSION_HEADERS = setOf("authorization", "media-user-token", "client-token", "app-platform", "spotify-app-version")[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportProvidersScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportProvidersScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportProvidersScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportProvidersScreen.kt[m
 [1mindex 2e1966e..07db30b 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportProvidersScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportProvidersScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportProvidersScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportProvidersScreen.kt[m
 [36m@@ -36,7 +36,7 @@[m [mfun ImportProvidersScreen([m
      // some file managers label .csv as text/plain or octet-stream, so don't filter too hard[m
      val backupPicker =[m
@@ -376,10 +376,10 @@
                          icon = painterResource(R.drawable.backup),[m
                          iconShape = CircleShape,[m
                          onClick = {[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportSyncScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportSyncScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportSyncScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportSyncScreen.kt[m
 [1mindex ca5d890..03d457b 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportSyncScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/importsync/ImportSyncScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportSyncScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/importsync/ImportSyncScreen.kt[m
 [36m@@ -146,7 +146,7 @@[m [mfun ImportSyncScreen([m
              items = listOf([m
                  SettingsItem([m
@@ -389,10 +389,10 @@
                      icon = painterResource(R.drawable.backup),[m
                      iconShape = CircleShape,[m
                      onClick = { exportLauncher.launch("mochy-library-${LocalDate.now()}.csv") },[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/index.html b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/index.html[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/index.html b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/index.html[m
 [1mindex f7973f3..d3b4594 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/index.html[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/index.html[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/index.html[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/index.html[m
 [36m@@ -4,7 +4,7 @@[m
  <meta charset="utf-8">[m
  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">[m
@@ -402,7 +402,7 @@
  <meta name="theme-color" content="#0e0e0f">[m
  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">[m
  <link rel="preconnect" href="https://fonts.googleapis.com">[m
-[36m@@ -532,7 +532,7 @@[m [mecho "built build/neon-night.mochyymodule.zip"</code></pre>[m
+[36m@@ -532,7 +532,7 @@[m [mecho "built build/neon-night.wanzoramodule.zip"</code></pre>[m
    { "key": "style", "label": "Glass", "type": "select", "default": "liquid", "options": [[m
      { "value": "liquid", "label": "Liquid glass", "glass": { "blur": 7, "uniforms": { "tintAlpha": 0.42 } } },[m
      { "value": "clear",  "label": "Clear glass",  "glass": { "blur": 2.5, "uniforms": { "tintAlpha": 0.16 } } },[m
@@ -429,16 +429,16 @@
          "look": { "bottomBar": "FROSTED" } }[m
      ] },[m
      { "key": "fringe", "label": "Colour fringe", "type": "toggle", "default": "true",[m
-[36m@@ -2164,7 +2164,7 @@[m [munzip -l neon-night.mochyymodule.zip</code></pre>[m
- <tr><td>"The newest release has no module in it"</td><td>the zip's name needs <code>mochyymodule</code> in it and has to end in <code>.zip</code></td></tr>[m
+[36m@@ -2164,7 +2164,7 @@[m [munzip -l neon-night.wanzoramodule.zip</code></pre>[m
+ <tr><td>"The newest release has no module in it"</td><td>the zip's name needs <code>wanzoramodule</code> in it and has to end in <code>.zip</code></td></tr>[m
  <tr><td>"That file isn't a module"</td><td>no <code>manifest.json</code> at the zip's root or one folder in, or it isn't a zip</td></tr>[m
  <tr><td>"…its .zip doesn't say where from"</td><td>the zip lists <code>search</code>, <code>stream</code>, <code>lyrics</code> or <code>metadata</code> but has no <code>url</code></td></tr>[m
 [31m-<tr><td>"…signed with the same key as your Mochy"</td><td>the zip's code was built with another key, like a debug zip on a release mochy</td></tr>[m
 [32m+[m[32m<tr><td>"…signed with the same key as your WANZORA"</td><td>the zip's code was built with another key, like a debug zip on a release mochy</td></tr>[m
  <tr><td>"This module's code didn't start"</td><td>built for another api version, or its module.apk has no entry meta-data. <code>adb logcat -s CodeModules</code> says which</td></tr>[m
- <tr><td>no update button after a release</td><td>mochy checks each module a few times a day, tap <b>check for updates</b> on its page. the module must have been added from that github project or link (not a file), and the release's zip must say <code>mochyymodule</code></td></tr>[m
+ <tr><td>no update button after a release</td><td>mochy checks each module a few times a day, tap <b>check for updates</b> on its page. the module must have been added from that github project or link (not a file), and the release's zip must say <code>wanzoramodule</code></td></tr>[m
  <tr><td>"Couldn't update …"</td><td>the same reasons as adding it, the message says which. if your new manifest has another <code>id</code>, it's a different module: keep the id</td></tr>[m
-[36m@@ -2333,7 +2333,7 @@[m [munzip -l neon-night.mochyymodule.zip</code></pre>[m
+[36m@@ -2333,7 +2333,7 @@[m [munzip -l neon-night.wanzoramodule.zip</code></pre>[m
      <p>not affiliated by google, apple, or other.</p>[m
      <span class="footer-year">2026</span>[m
    </div>[m
@@ -447,10 +447,10 @@
      <a href="#welcome">Docs</a>[m
      <a href="https://github.com/realidkroo/Mochy-Music">Github</a>[m
      <a href="https://discord.gg/NTmqVphbRY">Join discord</a>[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordPreview.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordPreview.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordPreview.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordPreview.kt[m
 [1mindex 84064d6..be406dd 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordPreview.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordPreview.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordPreview.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordPreview.kt[m
 [36m@@ -409,7 +409,7 @@[m [mprivate fun PictureView(picture: PresencePicture) {[m
              Box(fill.background(Color(0xFF1A1A1A))) {[m
                  Image([m
@@ -460,10 +460,10 @@
                      contentScale = ContentScale.Crop,[m
                      // the launcher picture has a safe margin around it, the github copy is cropped the same[m
                      modifier =[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordScreen.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordScreen.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordScreen.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordScreen.kt[m
 [1mindex 4b57069..6e0a2e7 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordScreen.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/settings/integrations/discord/DiscordScreen.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordScreen.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/settings/integrations/discord/DiscordScreen.kt[m
 [36m@@ -302,7 +302,7 @@[m [mprivate fun CustomizeSection([m
          )[m
      }[m
@@ -473,10 +473,10 @@
  [m
      DiscordSectionTitle(stringResource(R.string.discord_section_strings))[m
      DiscordNoticeCard(stringResource(R.string.discord_empty_to_hide))[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/ProfileIdCard.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/ProfileIdCard.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/ProfileIdCard.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/ProfileIdCard.kt[m
 [1mindex 85ddc45..88e6158 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/ProfileIdCard.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/ProfileIdCard.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/ProfileIdCard.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/ProfileIdCard.kt[m
 [36m@@ -232,7 +232,7 @@[m [minternal fun ProfileIdCard([m
                  }[m
              }[m
@@ -486,11 +486,11 @@
                  color = if (silver) Color(0xFF2B2B30).copy(alpha = 0.78f) else Color(0xFFDCDCDC),[m
                  background = if (silver) Color.Black.copy(alpha = 0.16f) else Color(0xFF222222),[m
                  modifier = Modifier[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/WelcomeWipe.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/WelcomeWipe.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/WelcomeWipe.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/WelcomeWipe.kt[m
 [1mindex eb55932..c2af483 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/WelcomeWipe.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/setup/onboarding/WelcomeWipe.kt[m
-[36m@@ -23,7 +23,7 @@[m [mimport com.mochyy.mochymusic.ui.theme.InterFontFamily[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/WelcomeWipe.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/setup/onboarding/WelcomeWipe.kt[m
+[36m@@ -23,7 +23,7 @@[m [mimport com.wanzora.wanzoramusic.ui.theme.InterFontFamily[m
  [m
  private val CurtainFill = Color(0xFFD9D9D9)[m
  private val CurtainOutline = Color(0xFFB4B4B4)[m
@@ -499,10 +499,10 @@
  [m
  /** the curtain's width in screens: wider than the page, so it covers everything for a moment without ever stopping */[m
  internal const val CurtainSpan = 1.45f[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/AboutSheet.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/AboutSheet.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/AboutSheet.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/AboutSheet.kt[m
 [1mindex 245493b..e864094 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/AboutSheet.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/AboutSheet.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/AboutSheet.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/AboutSheet.kt[m
 [36m@@ -218,7 +218,7 @@[m [mprivate val Licenses =[m
      listOf([m
          LicenseEntry([m
@@ -521,10 +521,10 @@
              scrollProgress = { scrollState.value / ringScrollRangePx },[m
              modifier =[m
                  Modifier[m
-[1mdiff --git a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/UpdateSheet.kt b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/UpdateSheet.kt[m
+[1mdiff --git a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/UpdateSheet.kt b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/UpdateSheet.kt[m
 [1mindex 213a66f..763dfc5 100644[m
-[1m--- a/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/UpdateSheet.kt[m
-[1m+++ b/app/src/main/kotlin/com/mochyy/mochymusic/ui/screens/update/UpdateSheet.kt[m
+[1m--- a/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/UpdateSheet.kt[m
+[1m+++ b/app/src/main/kotlin/com/wanzora/wanzoramusic/ui/screens/update/UpdateSheet.kt[m
 [36m@@ -215,7 +215,7 @@[m [mprivate fun ColumnScope.UpdateSheetContent([m
      Box(Modifier.fillMaxWidth()) {[m
          // centred just inside the sheet's top-right corner so its edge cuts the ring off, no size of its own so it never pushes content around[m

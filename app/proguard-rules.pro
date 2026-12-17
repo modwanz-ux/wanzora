@@ -6,20 +6,20 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # WEB_REMIX Streaming - WebView JavaScript interfaces
--keepclassmembers class com.mochyy.mochymusic.utils.sabr.EjsNTransformSolver$SolverWebView {
+-keepclassmembers class com.wanzora.wanzoramusic.utils.sabr.EjsNTransformSolver$SolverWebView {
     @android.webkit.JavascriptInterface public *;
 }
--keepclassmembers class com.mochyy.mochymusic.utils.cipher.CipherWebView {
+-keepclassmembers class com.wanzora.wanzoramusic.utils.cipher.CipherWebView {
     @android.webkit.JavascriptInterface public *;
 }
--keepclassmembers class com.mochyy.mochymusic.utils.potoken.PoTokenWebView {
+-keepclassmembers class com.wanzora.wanzoramusic.utils.potoken.PoTokenWebView {
     @android.webkit.JavascriptInterface public *;
 }
 
 # Keep streaming utility classes
--keep class com.mochyy.mochymusic.utils.cipher.** { *; }
--keep class com.mochyy.mochymusic.utils.sabr.** { *; }
--keep class com.mochyy.mochymusic.utils.potoken.** { *; }
+-keep class com.wanzora.wanzoramusic.utils.cipher.** { *; }
+-keep class com.wanzora.wanzoramusic.utils.sabr.** { *; }
+-keep class com.wanzora.wanzoramusic.utils.potoken.** { *; }
 
 # Keep coroutine continuation for WebView callbacks
 -keepclassmembers class * {
@@ -105,11 +105,11 @@
 
 ## Queue Persistence Rules
 # Keep queue-related classes to prevent serialization issues in release builds
--keep class com.mochyy.mochymusic.models.PersistQueue { *; }
--keep class com.mochyy.mochymusic.models.PersistPlayerState { *; }
--keep class com.mochyy.mochymusic.models.QueueData { *; }
--keep class com.mochyy.mochymusic.models.QueueType { *; }
--keep class com.mochyy.mochymusic.playback.queues.** { *; }
+-keep class com.wanzora.wanzoramusic.models.PersistQueue { *; }
+-keep class com.wanzora.wanzoramusic.models.PersistPlayerState { *; }
+-keep class com.wanzora.wanzoramusic.models.QueueData { *; }
+-keep class com.wanzora.wanzoramusic.models.QueueType { *; }
+-keep class com.wanzora.wanzoramusic.playback.queues.** { *; }
 
 # Keep serialization methods for queue persistence
 -keepclassmembers class * implements java.io.Serializable {
@@ -118,7 +118,7 @@
 }
 
 ## Google Cast Rules
--keep class com.mochyy.mochymusic.cast.** { *; }
+-keep class com.wanzora.wanzoramusic.cast.** { *; }
 -keep class com.google.android.gms.cast.** { *; }
 -keep class androidx.mediarouter.** { *; }
 
@@ -126,26 +126,26 @@
 -dontwarn com.google.re2j.**
 
 # Vibra fingerprint library
--keep class com.mochyy.mochymusic.recognition.VibraSignature { *; }
--keepclassmembers class com.mochyy.mochymusic.recognition.VibraSignature {
+-keep class com.wanzora.wanzoramusic.recognition.VibraSignature { *; }
+-keepclassmembers class com.wanzora.wanzoramusic.recognition.VibraSignature {
     native <methods>;
 }
 
 # Module store native signing bridge
--keep class com.mochyy.mochymusic.modules.browser.StoreSignature { *; }
--keepclassmembers class com.mochyy.mochymusic.modules.browser.StoreSignature {
+-keep class com.wanzora.wanzoramusic.modules.browser.StoreSignature { *; }
+-keepclassmembers class com.wanzora.wanzoramusic.modules.browser.StoreSignature {
     native <methods>;
 }
 
 ## Modules from a zip and compiled .mochypck packs
 # a pack's code reaches mochy through the bridge and serializable catalog/pack wire types
--keep class com.mochyy.mochymusic.module.bridge.shared.** { *; }
--keep class com.mochyy.mochymusic.module.catalog.** { *; }
--keep class com.mochyy.mochymusic.module.CatalogSessionConfig { *; }
--keep class com.mochyy.mochymusic.module.Integration** { *; }
--keep class com.mochyy.mochymusic.module.ResolvedLinkResult { *; }
--keep class com.mochyy.mochymusic.importer.ServiceHistoryArchive$** { *; }
--keep class com.mochyy.mochymusic.pack.** { *; }
+-keep class com.wanzora.wanzoramusic.module.bridge.shared.** { *; }
+-keep class com.wanzora.wanzoramusic.module.catalog.** { *; }
+-keep class com.wanzora.wanzoramusic.module.CatalogSessionConfig { *; }
+-keep class com.wanzora.wanzoramusic.module.Integration** { *; }
+-keep class com.wanzora.wanzoramusic.module.ResolvedLinkResult { *; }
+-keep class com.wanzora.wanzoramusic.importer.ServiceHistoryArchive$** { *; }
+-keep class com.wanzora.wanzoramusic.pack.** { *; }
 
 ## Ktor client engine (let r8 strip unused ktor openapi, network, and server packages)
 -keep class io.ktor.client.engine.okhttp.** { *; }

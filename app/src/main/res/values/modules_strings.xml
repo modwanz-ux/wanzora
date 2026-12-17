@@ -142,7 +142,7 @@
     <string name="modules_file_not_signed">Can\'t install: this .zip carries its own app code, and Wanzora only runs code signed with Wanzora\'s own key. Its author can ship it as a .mochypck module pack instead, which Wanzora runs in a sandbox.</string>
     <string name="modules_code_broken">This module\'s code didn\'t start. It may be made for a different version of Wanzora.</string>
     <string name="modules_github_no_release">That GitHub project hasn\'t published a release yet. Ask whoever made it to publish one with the module\'s .zip attached.</string>
-    <string name="modules_github_no_module">The newest release has no module in it. Wanzora looks for a .zip with \"mochyymodule\" in its name, like glass.mochyymodule.zip.</string>
+    <string name="modules_github_no_module">The newest release has no module in it. Wanzora looks for a .zip with \"wanzoramodule\" in its name, like glass.wanzoramodule.zip.</string>
     <string name="skin_customise_row">Customise %1$s</string>
     <string name="skin_customise_title">Customise</string>
     <string name="skin_audio_lossy">Lossy</string>
